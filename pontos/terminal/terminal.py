@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2019-2023 Greenbone AG
+# SPDX-FileCopyrightText: 2019-2027 Greenbone AG
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
